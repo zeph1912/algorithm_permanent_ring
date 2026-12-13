@@ -1,0 +1,16 @@
+Bundled local source dependency
+
+Only the transitive Monomial.BinetMinc import closure is included.
+Copied without mathematical modifications from the existing Monomial project.
+Unrelated project modules, sources, logs, data, and build artifacts are excluded.
+Released with the original package material under CC BY-NC-SA-4.0.
+See LICENSE.txt and THIRD_PARTY.txt.
+The package audit checks the final theorem including these dependencies.
+
+Included modules:
+Monomial.BinetMinc
+Monomial.CyclePartitions
+Monomial.ForcedPairs
+Monomial.PartitionAssignments
+Monomial.PartitionPolynomial
+Monomial.Rectangular

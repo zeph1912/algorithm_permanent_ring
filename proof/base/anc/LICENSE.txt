@@ -1,0 +1,12 @@
+Copyright (c) 2026 Radu Curticapean
+
+Original material in this package, including the bundled local Monomial
+modules, is licensed under the Creative Commons Attribution-NonCommercial-
+ShareAlike 4.0 International license (SPDX: CC-BY-NC-SA-4.0).
+
+License: https://creativecommons.org/licenses/by-nc-sa/4.0/
+Legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en
+The full legal code is included in LICENSES/CC-BY-NC-SA-4.0.txt.
+
+Third-party dependencies retain their own licenses. No relicensing of
+Lean, mathlib, or their dependencies is intended. See THIRD_PARTY.txt.

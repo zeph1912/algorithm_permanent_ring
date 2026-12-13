@@ -1,0 +1,5 @@
+cycle check and two-block test 3 101
+cycle check and two-block test 21 101
+cycle check and two-block test 598 1201
+class 3, n=6000, one fibre with h=1 and h=2 1000000 pass
+class 3, n=6000, one fibre with h=1 and h=2 10000 pass

@@ -1,0 +1,294 @@
+Checking Permanent.ABP
+Checking Permanent.Canonical
+Checking Permanent.Counting
+Checking Monomial.Rectangular
+Checking Monomial.CyclePartitions
+Checking Monomial.PartitionAssignments
+Checking Monomial.ForcedPairs
+Checking Monomial.PartitionPolynomial
+Checking Monomial.BinetMinc
+Checking Permanent.BinetMinc
+Checking Permanent.PrefixCounting
+Checking Permanent.EndpointCounting
+Checking Permanent.TailDeletion
+Checking Permanent.StateCounting
+Checking Permanent.CutoffMass
+Checking Permanent.ClassAutomaton
+Checking Permanent.WeightedDAG
+Checking Permanent.ClassGraph
+Checking Permanent.ClassGraphSize
+Checking Permanent.CompletionWeights
+Checking Permanent.CompletionPolynomial
+Checking Permanent.ElementaryConstants
+Checking Permanent.ClassDecomposition
+Checking Permanent.PartitionRelabel
+Checking Permanent.PartitionSplit
+Checking Permanent.CompletionRelabel
+Checking Permanent.PruningSafety
+Checking Permanent.PartitionRefinement
+Checking Permanent.PartitionWeight
+Checking Permanent.MarkedAssignment
+Checking Permanent.MarkedClassSum
+Checking Permanent.FiniteMarkedAssignment
+Checking Permanent.FiniteMarkedClass
+Checking Permanent.FiniteContinuation
+Checking Permanent.FinitePin
+Checking Permanent.SubsetRelabel
+Checking Permanent.FiniteRelabel
+Checking Permanent.MarkedRealization
+Checking Permanent.RealizationInvariant
+Checking Permanent.RealizationTransitions
+Checking Permanent.StateContinuation
+Checking Permanent.StateRealizationTransitions
+Checking Permanent.DirectCompletion
+Checking Permanent.ChoiceReindex
+Checking Permanent.ChoiceValues
+Checking Permanent.StateChoiceRecurrence
+Checking Permanent.WeightedDAGMap
+[project]/Permanent/WeightedDAGMap.lean:20:0: warning: automatically included section variable(s) unused in theorem `Permanent.WeightedDAG.paths_map`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Checking Permanent.RejectedContinuation
+Checking Permanent.ClassGraphCertificate
+Checking Permanent.DirectGraphCorrect
+[project]/Permanent/DirectGraphCorrect.lean:33:29: warning: Variable name `D` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _D
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Checking Permanent.ResidualZero
+Checking Permanent.ScheduleMass
+Checking Permanent.ClassAssembly
+Checking Permanent.ElementaryDAG
+[project]/Permanent/ElementaryDAG.lean:102:34: warning: Unused tactic linter: `contradiction` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+[project]/Permanent/ElementaryDAG.lean:102:34: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Checking Permanent.BinaryConstant
+[project]/Permanent/BinaryConstant.lean:45:62: warning: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+[project]/Permanent/BinaryConstant.lean:45:62: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+[project]/Permanent/BinaryConstant.lean:63:28: warning: This simp argument is unused:
+  hb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [binaryConstant, hz, Label.eval, integerSign, h1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[project]/Permanent/BinaryConstant.lean:67:28: warning: This simp argument is unused:
+  hb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [binaryConstant, hz, Label.eval, integerSign, h1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Checking Permanent.EdgeExpansion
+[project]/Permanent/EdgeExpansion.lean:47:0: warning: automatically included section variable(s) unused in theorem `Permanent.WeightedDAG.expandEdges_size`:
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+[project]/Permanent/EdgeExpansion.lean:88:51: warning: This simp argument is unused:
+  Fintype.sum_sigma
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ExpandedEdge, Fintype.sum_sum_type, K, ElementaryDAG.weighted, expandEdges, Sum.inr_ne_inl,
+    ite_false, sum_const_zero, zero_add, Sum.inl.injEq, show (Label.one : Label n).eval A = 1 from rfl, one_mul, f]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[project]/Permanent/EdgeExpansion.lean:89:6: warning: This simp argument is unused:
+  K
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ExpandedEdge, Fintype.sum_sum_type, Fintype.sum_sigma, ElementaryDAG.weighted, expandEdges,
+    Sum.inr_ne_inl, ite_false, sum_const_zero, zero_add, Sum.inl.injEq, show (Label.one : Label n).eval A = 1 from rfl,
+    one_mul, f]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[project]/Permanent/EdgeExpansion.lean:89:9: warning: This simp argument is unused:
+  ElementaryDAG.weighted
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ExpandedEdge, Fintype.sum_sum_type, Fintype.sum_sigma, K, expandEdges, Sum.inr_ne_inl, ite_false,
+    sum_const_zero, zero_add, Sum.inl.injEq, show (Label.one : Label n).eval A = 1 from rfl, one_mul, f]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[project]/Permanent/EdgeExpansion.lean:89:33: warning: This simp argument is unused:
+  expandEdges
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ExpandedEdge, Fintype.sum_sum_type, Fintype.sum_sigma, K, ElementaryDAG.weighted, Sum.inr_ne_inl,
+    ite_false, sum_const_zero, zero_add, Sum.inl.injEq, show (Label.one : Label n).eval A = 1 from rfl, one_mul, f]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[project]/Permanent/EdgeExpansion.lean:90:104: warning: This simp argument is unused:
+  f
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ExpandedEdge, Fintype.sum_sum_type, Fintype.sum_sigma, K, ElementaryDAG.weighted, expandEdges,
+    Sum.inr_ne_inl, ite_false, sum_const_zero, zero_add, Sum.inl.injEq, show (Label.one : Label n).eval A = 1 from rfl,
+    one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[project]/Permanent/EdgeExpansion.lean:127:25: warning: This simp argument is unused:
+  eq_self_iff_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hh, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[project]/Permanent/EdgeExpansion.lean:144:32: warning: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hw, ite_false, mul_add, add_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+[project]/Permanent/EdgeExpansion.lean:144:42: warning: This simp argument is unused:
+  mul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hw, ite_false, mul_zero, add_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Checking Permanent.ElementaryProgram
+Checking Permanent.ProgramOperations
+Checking Permanent.ClassExpansion
+Checking Permanent.MultiscaleABP
+Checking Permanent.ExponentialRate
+Checking Permanent.LogIntervals
+[project]/Permanent/LogIntervals.lean:20:77: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Checking Permanent.StateRates
+Checking Permanent.RateCertificate
+Checking Permanent.SelectedStateBounds
+Checking Permanent.PolynomialOverhead
+Checking Permanent.MainTheorem
+Checking Permanent.PaperQuote
+Checking Permanent
+'Permanent.ABP.paths_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ABP.paths_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.correct_in_every_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.reachable_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.reachable_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.safe_pruning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.measured_invariants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.measured_pruned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.requirement_update' depends on axioms: [propext, Quot.sound]
+'Permanent.terminal_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.subset_generating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.small_subsets_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.binet_minc' depends on axioms: [propext, Classical.choice, Quot.sound]
+Permanent.MainABPStatement : Prop
+'Permanent.prefix_constrained_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.endpoint_sum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.early_covered_sets_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.residual_covered_sets_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.early_state_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.residual_state_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ABP.output_eq_of_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ABP.recurrence_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.cutoffMass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.weighted_requirement_drop_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ClassData.reachable_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ClassData.reachable_requirements' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ClassData.reachable_measured' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ClassData.states_early_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ClassData.states_residual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.WeightedDAG.forward_backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ClassData.graph_increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ClassData.graph_output_completed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ClassData.graph_size_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.completion_coefficient_L1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.completion_abs_le_factorial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.valid_completion_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.completion_residual_cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.completed_graph_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ClassData.graph_output_zero_of_source_failed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.large_completion_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.completion_coefficient_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.empty_permanent_abp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.completion_zero_of_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ClassData.states_empty_of_source_failed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.permanent_class_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.partitionLabelEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.terminalPartitionSum_eq_completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.partitionAtLeafEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.partition_sum_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.partitionRefinementEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.refinement_partition_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.binet_coefficient_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.binet_coefficient_bind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ClassData.support_pruning_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ClassData.residual_forest_pruning_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.marked_assignment_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.marked_assignment_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.marked_assignment_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.marked_class_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.marked_class_large_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.finiteMarkedAssignmentSum_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.smallBlockAssignmentEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.finite_marked_assignment_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.class_valid_erase_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.finite_marked_class_small_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.finite_marked_class_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.finite_marked_class_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.finite_marked_class_pin_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.finite_marked_class_entry_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.finite_marked_class_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.MarkedRealization.exists_of_total_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.MarkedRealization.exists_matching_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.MarkedRealization.continuation_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.reachable_state_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.stateContinuation_eq_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.stateContinuation_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.stateContinuation_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.stateContinuation_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.stateContinuation_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.stateContinuation_terminal_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.subset_partition_card_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.directCompletion_abs_two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.stateContinuation_choice_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.stateContinuation_zero_of_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.stateContinuation_zero_of_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ClassData.graph_correct_of_continuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ClassData.early_class_graph_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ClassData.residual_class_graph_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.scheduled_residual_graph_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.permanent_eq_class_graph_outputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ElementaryDAG.toABP_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.binaryConstant_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.integer_abp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.WeightedDAG.expandEdges_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.realizable_weighted_output_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ClassData.directGraph_realizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.multiscale_abp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.generating_function_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.log_interval_of_scaled_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ClassData.states_early_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ClassData.states_residual_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.selected_early_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.selected_residual_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.selected_early_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.selected_residual_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.selected_early_state_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.selected_residual_state_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.main_abp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Permanent.PaperQuote.main_abp :
+  ∃ C d,
+    0 < C ∧
+      ∀ (n : ℕ),
+        ∃ G,
+          (∀ (A : Fin n → Fin n → ℤ), Permanent.PaperQuote.ABP.output A G = Permanent.PaperQuote.permanent A) ∧
+            ↑G.vertices + ↑G.transitions ≤ C * (↑n + 1) ^ d * 2 ^ (0.999994 * ↑n)

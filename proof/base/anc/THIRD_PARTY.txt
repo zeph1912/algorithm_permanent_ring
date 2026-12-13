@@ -1,0 +1,16 @@
+External dependencies (downloaded; source not included)
+======================================================
+Lean 4.34.1: https://github.com/leanprover/lean4
+mathlib: https://github.com/leanprover-community/mathlib4
+Pinned revision: d13f23b723b8a846827a245b89c10fc7d3f11612
+mathlib is Apache-2.0; a copy is in LICENSES/Mathlib-Apache-2.0.txt.
+Other external dependencies and exact Git revisions are in lake-manifest.json.
+Consult each dependency's own license in its downloaded checkout.
+
+Bundled local dependency
+========================
+Monomial/: only the transitive BinetMinc import closure, six Lean files.
+Copied without mathematical edits from the author's existing local Monomial
+project. Released with the original package material under CC BY-NC-SA-4.0.
+The original local project contained no separate license file. This notice
+records provenance without including local directory names or unrelated work.

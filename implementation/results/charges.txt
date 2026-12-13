@@ -1,0 +1,16 @@
+M 1000000 G 988737 budgets per row 654958 144910 11948
+cutoff 3 log margins in millionths, rounded down 765562 123442 338446 740174
+cutoff 21 log margins in millionths, rounded down 790429 197168 693339 663716
+cutoff 598 log margins in millionths, rounded down 82811 123852 600005 294293131166
+minimum slack 2013692 at size 3 tail slack slope 40616618084
+leading counter coefficient 1133984247243440
+M 10000 G 9889 budgets per row 6551 1450 121
+cutoff 3 log margins in millionths, rounded down 153216 396328 516313 166825
+cutoff 21 log margins in millionths, rounded down 513901 133669 374301 533429
+cutoff 598 log margins in millionths, rounded down 77074 680522 615969 3150875465
+minimum slack 26470 at size 3 tail slack slope 4078956
+leading counter coefficient 1149372950
+2^(988737/1000000) < 1.9845
+difference in exponents 163/1000000
+old / capped (floor) 907420
+capped / small (floor) 986611

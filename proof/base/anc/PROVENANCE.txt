@@ -1,0 +1,29 @@
+PACKAGE PROVENANCE — VERSION 1.0.1, 2026-11-02
+
+This arXiv companion package is based on the portable version 1.0.0
+verified on 2026-10-30. All 61 original Permanent modules and all six
+bundled Monomial modules are preserved byte for byte from that release.
+The portable release already contained narrowly scoped import/proof-step
+adjustments in ABP.lean, Canonical.lean, Counting.lean, and
+EndpointCounting.lean, to remove machine-specific dependency assumptions.
+Those verified adjustments are retained.
+
+Changes in this companion package:
+* Add Permanent/PaperQuote.lean from the working formalization. It proves
+  the compact integer-matrix theorem quoted in the current paper.
+* Import that module from Permanent.lean and type-check its theorem in
+  Audit.lean. The underlying Permanent.main_abp and its proof are unchanged.
+* Update the paper title, scope explanation, citation, and verification
+  documentation. Remove service-specific upload instructions and metadata.
+* Retain the existing licenses, pinned Lean/mathlib versions, bundled
+  dependency closure, checksum verifier, and optional certificate generator.
+
+The formalization concerns an earlier atomic-star/capped-residual
+construction. It is not a formalization of the current paper's algorithmic
+running-time argument or 280-cutoff appendix. The proved exponent 0.999994
+still implies the current paper's ABP existence bound.
+
+The paper source identified in the original release was
+permanent-multiscale-v2.tex, SHA-256
+  e426a00d02b301ef8487e362b364a43194426edc638ebf0eeb1775cda96ffe1e
+This is the historical proof target, not a hash of the current paper.

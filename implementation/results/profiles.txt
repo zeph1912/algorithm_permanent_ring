@@ -1,0 +1,14 @@
+profile checks 1000000 215308 [39794, 111033, 64481]
+extra profile 1000000 48 assigned to 2
+extra profile 1000000 2396 assigned to 1
+extra profile 1000000 1000003 assigned to 1
+extra profile 1000000 1247 assigned to 1
+extra profile 1000000 3000 assigned to 3
+extra profile 1000000 6000 assigned to 3
+profile checks 10000 215308 [39794, 111217, 64297]
+extra profile 10000 48 assigned to 2
+extra profile 10000 2396 assigned to 1
+extra profile 10000 1000003 assigned to 1
+extra profile 10000 1247 assigned to 1
+extra profile 10000 3000 assigned to 3
+extra profile 10000 6000 assigned to 3

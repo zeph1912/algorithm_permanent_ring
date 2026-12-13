@@ -1,0 +1,283 @@
+python3 check.py
+Verified 88 files.
+Scanned 69 local Lean sources
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Checking Monomial.Rectangular
+Checking Monomial.ForcedPairs
+Checking Monomial.CyclePartitions
+Checking Permanent.ABP
+Checking Permanent.Canonical
+Checking Permanent.Counting
+Checking Monomial.PartitionPolynomial
+Checking Monomial.PartitionAssignments
+Checking Permanent.WeightedDAG
+Checking Permanent.EndpointCounting
+Checking Permanent.CutoffMass
+Checking Permanent.PrefixCounting
+Checking Monomial.BinetMinc
+Checking Permanent.ElementaryDAG
+Checking Permanent.WeightedDAGMap
+Permanent/ElementaryDAG.lean:102:34: warning: Unused tactic linter: `contradiction` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Permanent/ElementaryDAG.lean:102:34: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+
+Checking Permanent.TailDeletion
+Checking Permanent.BinaryConstant
+Permanent/WeightedDAGMap.lean:20:0: warning: automatically included section variable(s) unused in theorem `Permanent.WeightedDAG.paths_map`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+
+Checking Permanent.EdgeExpansion
+Checking Permanent.BinetMinc
+Permanent/BinaryConstant.lean:45:62: warning: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Permanent/BinaryConstant.lean:45:62: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Permanent/BinaryConstant.lean:63:28: warning: This simp argument is unused:
+  hb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [binaryConstant, hz, Label.eval, integerSign, h1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Permanent/BinaryConstant.lean:67:28: warning: This simp argument is unused:
+  hb
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [binaryConstant, hz, Label.eval, integerSign, h1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+Checking Permanent.StateCounting
+Checking Permanent.ExponentialRate
+Checking Permanent.ClassAutomaton
+Permanent/EdgeExpansion.lean:47:0: warning: automatically included section variable(s) unused in theorem `Permanent.WeightedDAG.expandEdges_size`:
+  [CommRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CommRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Permanent/EdgeExpansion.lean:88:51: warning: This simp argument is unused:
+  Fintype.sum_sigma
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ExpandedEdge, Fintype.sum_sum_type, K, ElementaryDAG.weighted, expandEdges, Sum.inr_ne_inl,
+    ite_false, sum_const_zero, zero_add, Sum.inl.injEq, show (Label.one : Label n).eval A = 1 from rfl, one_mul, f]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Permanent/EdgeExpansion.lean:89:6: warning: This simp argument is unused:
+  K
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ExpandedEdge, Fintype.sum_sum_type, Fintype.sum_sigma, ElementaryDAG.weighted, expandEdges,
+    Sum.inr_ne_inl, ite_false, sum_const_zero, zero_add, Sum.inl.injEq, show (Label.one : Label n).eval A = 1 from rfl,
+    one_mul, f]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Permanent/EdgeExpansion.lean:89:9: warning: This simp argument is unused:
+  ElementaryDAG.weighted
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ExpandedEdge, Fintype.sum_sum_type, Fintype.sum_sigma, K, expandEdges, Sum.inr_ne_inl, ite_false,
+    sum_const_zero, zero_add, Sum.inl.injEq, show (Label.one : Label n).eval A = 1 from rfl, one_mul, f]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Permanent/EdgeExpansion.lean:89:33: warning: This simp argument is unused:
+  expandEdges
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ExpandedEdge, Fintype.sum_sum_type, Fintype.sum_sigma, K, ElementaryDAG.weighted, Sum.inr_ne_inl,
+    ite_false, sum_const_zero, zero_add, Sum.inl.injEq, show (Label.one : Label n).eval A = 1 from rfl, one_mul, f]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Permanent/EdgeExpansion.lean:90:104: warning: This simp argument is unused:
+  f
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [ExpandedEdge, Fintype.sum_sum_type, Fintype.sum_sigma, K, ElementaryDAG.weighted, expandEdges,
+    Sum.inr_ne_inl, ite_false, sum_const_zero, zero_add, Sum.inl.injEq, show (Label.one : Label n).eval A = 1 from rfl,
+    one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Permanent/EdgeExpansion.lean:127:25: warning: This simp argument is unused:
+  eq_self_iff_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hh, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Permanent/EdgeExpansion.lean:144:32: warning: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hw, ite_false, mul_add, add_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Permanent/EdgeExpansion.lean:144:42: warning: This simp argument is unused:
+  mul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hw, ite_false, mul_zero, add_zero, zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+Checking Permanent.ElementaryProgram
+Checking Permanent.LogIntervals
+Checking Permanent.ClassGraph
+Checking Permanent.ProgramOperations
+Permanent/LogIntervals.lean:20:77: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Checking Charges
+Checking Permanent.ClassGraphSize
+Checking Permanent.CompletionWeights
+'Charges.valid1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Charges.valid2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Charges.valid3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Charges.coverage' depends on axioms: [propext, Quot.sound]
+'Charges.monotone_fees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Charges.direct1' depends on axioms: [propext, Quot.sound]
+'Charges.direct2' depends on axioms: [propext, Quot.sound]
+'Charges.direct3' depends on axioms: [propext, Quot.sound]
+
+Checking Slices
+Checking Permanent.ClassDecomposition
+Checking Permanent.CompletionPolynomial
+Checking Permanent.PartitionRelabel
+Checking Permanent.PartitionSplit
+'Charges.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Charges.count_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Charges.charged_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking ReachBound
+Checking Permanent.PartitionRefinement
+'Permanent.ClassData.reachable_fee_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ClassData.fee_state_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking Permanent.PartitionWeight
+Checking Permanent.MarkedAssignment
+Checking Permanent.FiniteMarkedAssignment
+Checking Permanent.MarkedClassSum
+Checking Strategies
+Checking FibreProof
+Checking Permanent.FiniteMarkedClass
+'Permanent.policy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.policies_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.policy_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking Permanent.FiniteContinuation
+Checking CompletionDP
+Permanent/FiniteContinuation.lean:92:57: warning: This simp argument is unused:
+  hl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [heq, hv, hc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+Checking Permanent.FinitePin
+Checking Permanent.SubsetRelabel
+'Permanent.CompletionDP.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.CompletionDP.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking Permanent.FiniteRelabel
+Checking Permanent.MarkedRealization
+Checking Permanent.RealizationInvariant
+Checking Permanent.RealizationTransitions
+Checking Permanent.StateContinuation
+Checking Permanent.StateRealizationTransitions
+Checking Permanent.ChoiceReindex
+Checking Permanent.DirectCompletion
+Checking TerminalBridge
+Checking Permanent.ClassExpansion
+Checking Permanent.ChoiceValues
+Checking Permanent.StateChoiceRecurrence
+Checking Permanent.RejectedContinuation
+Checking Permanent.ClassGraphCertificate
+Checking Permanent.DirectGraphCorrect
+Permanent/DirectGraphCorrect.lean:33:29: warning: Variable name `D` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _D
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+
+Checking Permanent.MultiscaleABP
+Checking Permanent.PolynomialOverhead
+Checking Permanent.MainTheorem
+'Permanent.main_abp' depends on axioms: [propext, Classical.choice, Quot.sound]
+def Permanent.MainABPStatement : Prop :=
+∃ C d,
+  0 < C ∧
+    ∀ (n : ℕ),
+      ∃ G,
+        (∀ (R : Type) [inst : CommRing R] (A : Fin n → Fin n → R), G.output A = permanent A) ∧
+          ↑G.size ≤ C * (↑n + 1) ^ d * 2 ^ (988737 / 1000000 * ↑n)
+
+Checking Permanent.PaperQuote
+Checking Binary
+'Permanent.binary_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ring_abp' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking Permanent
+Checking Audit
+def Permanent.MainABPStatement : Prop :=
+∃ C d,
+  0 < C ∧
+    ∀ (n : ℕ),
+      ∃ G,
+        (∀ (R : Type) [inst : CommRing R] (A : Fin n → Fin n → R), G.output A = permanent A) ∧
+          ↑G.size ≤ C * (↑n + 1) ^ d * 2 ^ (988737 / 1000000 * ↑n)
+Permanent.explicit_abp (n : ℕ) :
+  ∃ G,
+    (∀ (R : Type) [inst : CommRing R] (A : Fin n → Fin n → R), G.output A = permanent A) ∧
+      ↑G.size ≤ 14 * 40 * 603 * 654958 ^ 3 * (↑n + 1) ^ 607 * 2 ^ (988737 / 1000000 * ↑n)
+Permanent.ring_abp.{u} (n : ℕ) :
+  ∃ G,
+    (∀ (R : Type u) [inst : CommRing R] (A : Fin n → Fin n → R), G.output A = permanent A) ∧
+      ↑G.size ≤ 14 * 40 * 603 * 654958 ^ 3 * (↑n + 1) ^ 607 * 2 ^ (988737 / 1000000 * ↑n)
+Permanent.binary_recovery (n : ℕ) :
+  ∃ G,
+    ↑G.size ≤ 14 * 40 * 603 * 654958 ^ 3 * (↑n + 1) ^ 607 * 2 ^ (988737 / 1000000 * ↑n) ∧
+      ∀ (X : Fin n → Fin n → ℕ), (∀ (i j : Fin n), X i j ≤ 1) → (G.output fun i j => ↑(X i j)).val = binaryTotal X
+Permanent.ClassData.directCompletion_polynomial {n ℓ : ℕ} (D : ClassData n ℓ) (st : State n ℓ)
+  (hr : D.Reachable D.keep st) (hf : st.2.1 = Finset.range n) :
+  D.directCompletion st.1 st.2.2 =
+    ∑ h ∈ Finset.range (n + 1),
+      if D.acceptsCount st.2.2 h then (∏ j, largeCompletionPolynomial D.cutoff ↑(st.1 j)).coeff h else 0
+Permanent.CompletionDP.recurrence (r d : ℕ) :
+  largeCompletionPolynomial r (d + 1) =
+    ∑ b ∈ Finset.range (d + 1),
+      if r < b + 1 then ↑(d.choose b) * (-1) ^ b * ↑b.factorial * Polynomial.X * largeCompletionPolynomial r (d - b)
+      else 0
+'Charges.valid1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Charges.valid2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Charges.valid3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.policies_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ClassData.reachable_fee_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ClassData.fee_state_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.stateContinuation_zero_of_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ClassData.charge_graph_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.binet_minc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.permanent_eq_policy_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ClassData.directCompletion_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.CompletionDP.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.CompletionDP.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.three_policy_abp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.explicit_abp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.main_abp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.PaperQuote.main_abp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.ring_abp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Permanent.binary_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Compiled or current 69 of 69 failed []
+Axiom audit passed for 29 distinct declarations.

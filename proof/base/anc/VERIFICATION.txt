@@ -1,0 +1,38 @@
+PACKAGE VERIFICATION — 2026-11-02
+
+Result: PASS.
+Command: LEAN_NUM_THREADS=1 python3 check.py --full
+Lean: 4.34.1, Linux x86_64.
+Mathlib: d13f23b723b8a846827a245b89c10fc7d3f11612.
+
+All 69 bundled project modules were recompiled from source, including
+the six Monomial dependencies and Permanent/PaperQuote.lean. The root
+Permanent.lean import and Audit.lean passed. The checked source files are
+byte-identical to the files distributed in this package.
+
+External compiled dependencies were reused from the local mathlib cache.
+The cached checkout's Git revision was checked against MATHLIB_REVISION.
+For this isolated verification only, the mathlib dependency was resolved
+through its local cached path. The distributed lakefile.toml and
+lake-manifest.json retain the portable Git-pinned configuration of version
+1.0.0, apart from the package version field. No local paths or cached build
+artifacts are distributed. This run does not claim a fresh network download
+or a rebuild of mathlib itself.
+
+Final core-theorem audit:
+'Permanent.main_abp' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+The integer-matrix theorem Permanent.PaperQuote.main_abp was compiled from
+source and its type was checked in Audit.lean. Its signature matches the
+quotation in the paper, ignoring whitespace; the printed appendix
+definitions likewise match the source. The wrapper does not modify the
+underlying elementary-label existence theorem or its proof.
+
+VERIFICATION.log records the successful build and audit, including linter
+warnings. Machine-specific paths are replaced by neutral labels. There
+were no proof errors or sorryAx reports.
+
+SHA256SUMS records every other bundled file. The Lean-only archive includes
+companion sources, pinned dependency metadata, documentation, licenses,
+and the verification record. The paper's TeX sources and PDF are excluded.
+Before delivery the archive is extracted and all checksums are verified.
