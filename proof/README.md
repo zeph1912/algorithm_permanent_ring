@@ -2,7 +2,7 @@
 
 Zhihao Yao (NJIT), Zhiwen Wang (NJIT), and Sichao Liu (Independent Researcher)
 
-The proof constructs an elementary algebraic branching program of size at most
+Using the main parameters in Table 2, the proof constructs an elementary algebraic branching program of size at most
 
     14 · 40 · 603 · 654958³ · (n+1)⁶⁰⁷ · 2^(988737 n / 1000000).
 
@@ -48,6 +48,6 @@ The correctness proof defines the terminal edge by a finite signed sum. The theo
 
 ## Scope
 
-Lean proves existence, size and correctness of the graph family, the terminal identities and exact residue recovery. The uniform construction time, the lower polynomial overhead of incremental block growth, the bit-operation analysis, and the smaller certificate at exponent 0.9889 are proved in the paper outside Lean. The Python evaluator in [implementation](../implementation/README.md) is tested separately.
+Lean proves existence, size and correctness of the graph family, the terminal identities and exact residue recovery. The uniform construction time, the lower polynomial overhead of incremental block growth, the bit-operation analysis, and the smaller-counter parameters in Table 3 (exponent 0.9889) are proved in the paper outside Lean. The Python evaluator in [implementation](../implementation/README.md) is tested separately.
 
 See `NOTICE.md` for the adaptation history and CC BY-NC-SA 4.0 terms.

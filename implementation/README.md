@@ -34,16 +34,16 @@ Run `make check` from this directory. Each target regenerates a result and compa
 |---|---|---|
 | `make charges` | Rational enclosures, integer inequalities, the affine tail, both counter bounds and the base 1.9845 | `python3 charges.py` |
 | `make binary` | All 66,067 binary matrices through order four against permutations and Ryser, grouped by nonzero count | `python3 checks.py binary` |
-| `make matrices` | 102 examples of orders 5–10 over the integers and modulo 2, 6, 97 and 1024. The main certificate also has a separate partition expansion on 70 examples | `python3 checks.py matrices` |
+| `make matrices` | 102 examples of orders 5–10 over the integers and modulo 2, 6, 97 and 1024. For Table 2, a separate partition expansion checks 70 examples | `python3 checks.py matrices` |
 | `make profiles` | All 215,308 integer partitions through 40, cutoff boundaries, overflow and strict rejection | `python3 checks.py profiles` |
 | `make cycles` | Independent cycle insertion, repeated centers and a terminal state for order 6000 | `python3 checks.py cycles` |
 | `make symbolic` | Edge order and all coefficients of the polynomial over the integers for orders 0–6 | `python3 symbolic.py` |
 
-The order-6000 test evaluates a completion polynomial for one prescribed state. It does not construct an order-6000 graph. The three columns of signed contributions in `matrices.txt` are for the main certificate. Lines beginning with `graph` give the scale, matrix order, and three triples counting states, transitions and nonzero terminal weights before elementary expansion. A fixed seed appears in `checks.py`.
+The order-6000 test evaluates a completion polynomial for one prescribed state. It does not construct an order-6000 graph. The three columns of signed contributions in `matrices.txt` use the three strategies in Table 2. Lines beginning with `graph` give the scale, matrix order, and three triples counting states, transitions and nonzero terminal weights before elementary expansion. A fixed seed appears in `checks.py`.
 
 ## How the pieces fit
 
-- `charges.py` defines both tables. The smaller one increases the exponent to 0.9889 and reduces the leading coefficient of the counter bound. The ratios in the output are rounded down and refer only to this bound.
+- `charges.py` defines `MAIN` (Table 2) and `SMALL` (Table 3). Table 4 compares the two exponential bases and the leading coefficients of the counter bound. The ratios in the output are rounded down and refer only to this bound.
 - `permanent.py` builds one row at a time. When a cutoff is at least n, it omits marks because no nonempty marked column could finish. Its direct numerical evaluator keeps signed integer weights and optionally reduces after each addition. Python dictionaries are convenient for small checks. The deterministic time bound in the paper uses balanced search trees.
 - `abp.py` splits negative variables and uses parallel edges to multiply by integer terminal constants. It builds the same graph for all input matrices of an order.
 - `checks.py` and `symbolic.py` supply independent oracles for the numerical and symbolic outputs. They do not import the formal proof.
