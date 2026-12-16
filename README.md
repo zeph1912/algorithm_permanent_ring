@@ -1,8 +1,10 @@
-# A Three-Block Algorithm for Computing the Permanent over Commutative Rings
+# An $O^*(1.9845^n)$ Algorithm for the Permanent over Commutative Rings
 
 Zhihao Yao (NJIT), Zhiwen Wang (NJIT), and Sichao Liu (Independent Researcher)
 
-This repository accompanies the paper of the same title. It contains the row-by-row algorithm, the parameter search and exact certificates, and a Lean proof of the whole-block construction.
+**Paper:** [arXiv:2612.20782](https://arxiv.org/abs/2612.20782)
+
+This repository accompanies the paper. It contains the row-by-row algorithm, the parameter search and exact certificates, and a Lean proof of the whole-block construction.
 
 A direct block starts at a prescribed row. How many more rows we add to that block determines how much it costs. Direct blocks and deferred blocks draw on the same budget. With the three strategies in Table 2, every partition fits at least one budget. Assigning it to the first budget that fits gives an exact algorithm using $O^*(2^{0.988737n})$ ring operations.
 
